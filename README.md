@@ -8,7 +8,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2600&pause=900&color=076885&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Faryal+Rifaz+%F0%9F%91%8B;MPhil+Statistics+%7C+Freelance+Data+Analyst;Meta-Analysis+(R)+%7C+Panel+Data+(STATA)+%7C+Python+ML;Turning+Complex+Data+into+Validated+Insights" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
+
+<!-- CUSTOM ANIMATED DATA ANALYST GIF (PURE WHITE BG) -->
+<img src="https://raw.githubusercontent.com/faryalrifaz3374/faryalrifaz3374/main/data_analyst.gif" width="240" alt="Data Analyst Animation" />
+
+<br/><br/>
 
 <!-- LINE 1: VIEWS (CENTERED, TEAL + GOLD) -->
 <img src="https://komarev.com/ghpvc/?username=faryalrifaz3374&label=VIEWS&color=F2CA0F&style=flat-square" alt="Profile Views" />
@@ -18,12 +23,7 @@
 <!-- LINE 2: OPEN FOR FREELANCE & COLLABS (DEEP TEAL) -->
 <img src="https://img.shields.io/badge/Open_for_Freelance_%26_Collabs-076885?style=flat-square" alt="Open for Freelance & Collabs" />
 
-<br/><br/>
-
-<!-- CUSTOM ANIMATED DATA ANALYST GIF (PURE WHITE BG) -->
-<img src="https://github.com/faryalrifaz3374/faryalrifaz3374/blob/main/data_analyst.gif?raw=true" width="240" alt="Data Analyst Animation" />
-
-<br/><br/>
+<br/>
 
 <!-- LINE 3: SOCIAL ACTION BAR -->
 <a href="https://www.linkedin.com/in/faryal-rifaz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -270,12 +270,11 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
 
 <br/>
 
-<!-- ANIMATED CONTRIBUTION SNAKE (Uncomment after adding the GitHub Action file) -->
+<!-- ANIMATED CONTRIBUTION SNAKE -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/faryalrifaz3374/faryalrifaz3374/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="98%" />
 </div>
 <br/>
-
 
 <div align="center">
 
