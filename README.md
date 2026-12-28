@@ -251,10 +251,10 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
-      <img width="98%" src="https://github-readme-stats.vercel.app/api?username=faryalrifaz3374&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=073647&title_color=F2CA0F&icon_color=F2CA0F&text_color=FFFFFF" alt="GitHub Stats" />
+      <img width="98%" src="https://github-readme-stats-fast.vercel.app/api?username=faryalrifaz3374&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=073647&title_color=F2CA0F&icon_color=F2CA0F&text_color=FFFFFF" alt="GitHub Stats" />
     </td>
     <td width="50%" align="center">
-      <img width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faryalrifaz3374&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=073647&title_color=F2CA0F&text_color=FFFFFF" alt="Top Languages" />
+      <img width="98%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=faryalrifaz3374&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=073647&title_color=F2CA0F&text_color=FFFFFF" alt="Top Languages" />
     </td>
   </tr>
   <tr>
