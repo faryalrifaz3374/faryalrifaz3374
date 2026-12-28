@@ -11,18 +11,22 @@
 <br/>
 
 <!-- LINE 1: VIEWS (CENTERED, TEAL + GOLD) -->
-<img src="https://komarev.com/ghpvc/?username=Faryalrifaz&label=VIEWS&color=F2CA0F&style=flat-square" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=faryalrifaz3374&label=VIEWS&color=F2CA0F&style=flat-square" alt="Profile Views" />
 
 <br/>
 
 <!-- LINE 2: OPEN FOR FREELANCE & COLLABS (DEEP TEAL) -->
 <img src="https://img.shields.io/badge/Open_for_Freelance_%26_Collabs-076885?style=flat-square" alt="Open for Freelance & Collabs" />
 
-<br/><br/>
+<br/>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/faryalrifaz3374/faryalrifaz3374/main/data_analyst.gif" width="240" alt="Data Analyst Animation" />
+</div>
+<br/>
 
 <!-- LINE 3: SOCIAL ACTION BAR -->
 <a href="https://www.linkedin.com/in/faryal-rifaz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Faryalrifaz"><img src="https://img.shields.io/badge/GitHub-076885?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/faryalrifaz3374"><img src="https://img.shields.io/badge/GitHub-076885?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:faryalrifaz@gmail.com"><img src="https://img.shields.io/badge/Email_Me-F2CA0F?style=for-the-badge&logo=gmail&logoColor=076885" alt="Gmail" /></a>
 <a href="https://twitter.com/FaryalRifaz"><img src="https://img.shields.io/badge/X_/_Twitter-076885?style=for-the-badge&logo=twitter&logoColor=F2CA0F" alt="Twitter" /></a>
 
@@ -142,7 +146,7 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
         <li>Isolated <i>Oldpeak</i> & chest pain type as key risk drivers</li>
         <li>Validated significance prior to predictive modeling</li>
       </ul>
-      <p align="right"><a href="https://github.com/Faryalrifaz"><b>Explore Repo →</b></a></p>
+      <p align="right"><a href="https://github.com/faryalrifaz3374"><b>Explore Repo →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🏠 House Price Prediction Pipeline</h4>
@@ -153,7 +157,7 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
         <li>Engineered & scaled skewed real-estate features</li>
         <li>Tuned Ridge regression vs. baseline models</li>
       </ul>
-      <p align="right"><a href="https://github.com/Faryalrifaz"><b>Explore Repo →</b></a></p>
+      <p align="right"><a href="https://github.com/faryalrifaz3374"><b>Explore Repo →</b></a></p>
     </td>
   </tr>
   <tr>
@@ -166,7 +170,7 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
         <li>Mapped decade-over-decade trends, volatility, and outliers across six decades of macro data</li>
         <li>Quantified how single-commodity dependency shaped long-run economic shifts</li>
       </ul>
-      <p align="right"><a href="https://github.com/Faryalrifaz"><b>Explore Repo →</b></a></p>
+      <p align="right"><a href="https://github.com/faryalrifaz3374"><b>Explore Repo →</b></a></p>
     </td>
   </tr>
 </table>
@@ -218,7 +222,7 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
   <tr>
     <td width="50%" valign="top">
       <h4>Machine Learning Intern · 2025</h4>
-      <p><a href="https://github.com/Faryalrifaz/DataZenix_internship2025"><b>Data Zenix Solutions</b></a></p>
+      <p><a href="https://github.com/faryalrifaz3374/DataZenix_internship2025"><b>Data Zenix Solutions</b></a></p>
       <ul>
         <li>Cleaned & preprocessed real-world datasets (missing values & outliers)</li>
         <li>Built & evaluated statistical models with validated assumptions</li>
@@ -227,7 +231,7 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
     </td>
     <td width="50%" valign="top">
       <h4>AI &amp; ML Intern · 2025</h4>
-      <p><a href="https://github.com/Faryalrifaz/MurickTechnologies-_internship2025"><b>Murick Technologies</b></a></p>
+      <p><a href="https://github.com/faryalrifaz3374/MurickTechnologies-_internship2025"><b>Murick Technologies</b></a></p>
       <ul>
         <li>Developed & tested applied ML models for practical use cases</li>
         <li>Built repeatable pipelines beyond single notebooks</li>
@@ -246,29 +250,29 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
-      <img width="98%" src="https://github-readme-stats.vercel.app/api?username=Faryalrifaz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=073647&title_color=F2CA0F&icon_color=F2CA0F&text_color=FFFFFF" alt="GitHub Stats" />
+      <img width="98%" src="https://github-readme-stats.vercel.app/api?username=faryalrifaz3374&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=073647&title_color=F2CA0F&icon_color=F2CA0F&text_color=FFFFFF" alt="GitHub Stats" />
     </td>
     <td width="50%" align="center">
-      <img width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faryalrifaz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=073647&title_color=F2CA0F&text_color=FFFFFF" alt="Top Languages" />
+      <img width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faryalrifaz3374&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=073647&title_color=F2CA0F&text_color=FFFFFF" alt="Top Languages" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img width="60%" src="https://github-readme-streak-stats.herokuapp.com?user=Faryalrifaz&theme=tokyonight&hide_border=true&background=073647&ring=F2CA0F&fire=F2CA0F&currStreakLabel=F2CA0F&sideLabels=FFFFFF&dates=F2CA0F" alt="GitHub Streak" />
+      <img width="60%" src="https://github-readme-streak-stats.herokuapp.com?user=faryalrifaz3374&theme=tokyonight&hide_border=true&background=073647&ring=F2CA0F&fire=F2CA0F&currStreakLabel=F2CA0F&sideLabels=FFFFFF&dates=F2CA0F" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Faryalrifaz&theme=tokyo-night&hide_border=true&bg_color=073647&color=F2CA0F&line=F2CA0F&point=FFFFFF&area=true" alt="Activity Graph" width="98%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=faryalrifaz3374&theme=tokyo-night&hide_border=true&bg_color=073647&color=F2CA0F&line=F2CA0F&point=FFFFFF&area=true" alt="Activity Graph" width="98%"/>
 </div>
 
 <br/>
 
-<!-- ANIMATED CONTRIBUTION SNAKE (Uncomment after adding the GitHub Action file below) -->
+<!-- ANIMATED CONTRIBUTION SNAKE (Uncomment after adding the GitHub Action file) -->
 <!--
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Faryalrifaz/Faryalrifaz/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="98%" />
+  <img src="https://raw.githubusercontent.com/faryalrifaz3374/faryalrifaz3374/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="98%" />
 </div>
 <br/>
 -->
