@@ -18,11 +18,12 @@
 <!-- LINE 2: OPEN FOR FREELANCE & COLLABS (DEEP TEAL) -->
 <img src="https://img.shields.io/badge/Open_for_Freelance_%26_Collabs-076885?style=flat-square" alt="Open for Freelance & Collabs" />
 
-<br/>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/faryalrifaz3374/faryalrifaz3374/main/data_analyst.gif" width="240" alt="Data Analyst Animation" />
-</div>
-<br/>
+<br/><br/>
+
+<!-- CUSTOM ANIMATED DATA ANALYST GIF (PURE WHITE BG) -->
+<img src="https://github.com/faryalrifaz3374/faryalrifaz3374/blob/main/data_analyst.gif?raw=true" width="240" alt="Data Analyst Animation" />
+
+<br/><br/>
 
 <!-- LINE 3: SOCIAL ACTION BAR -->
 <a href="https://www.linkedin.com/in/faryal-rifaz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
