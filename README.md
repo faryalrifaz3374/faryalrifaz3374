@@ -271,12 +271,11 @@ I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. schol
 <br/>
 
 <!-- ANIMATED CONTRIBUTION SNAKE (Uncomment after adding the GitHub Action file) -->
-<!--
 <div align="center">
   <img src="https://raw.githubusercontent.com/faryalrifaz3374/faryalrifaz3374/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="98%" />
 </div>
 <br/>
--->
+
 
 <div align="center">
 
