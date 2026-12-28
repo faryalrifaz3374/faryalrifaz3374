@@ -1,200 +1,295 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C2CB&height=220&section=header&text=Faryal%20Rifaz&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%7C%20Machine%20Learning%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<!-- SHIMMERING WAVING HEADER (PURE WHITE TEXT + SUBTLE TEAL OUTLINE + TWINKLING ANIMATION) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:044C62,100:D9A700&height=220&section=header&text=Faryal%20Rifaz&fontSize=60&fontColor=FFFFFF&stroke=044C62&strokeWidth=1&animation=twinkling&fontAlignY=38&desc=Statistical%20Consultant%20%7C%20Data%20Scientist%20%7C%20MPhil%20Statistics&descAlignY=63&descSize=19" width="100%"/>
 
+<!-- SLEEK ANIMATED TYPING EFFECT (POPPINS FONT, DEEP TEAL) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00C2CB&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Faryal+%F0%9F%91%8B;Data+Scientist+%26+ML+Engineer;Python+%7C+R+%7C+Power+BI+%7C+Excel;Turning+Raw+Data+into+Real+Decisions;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2600&pause=900&color=076885&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Faryal+Rifaz+%F0%9F%91%8B;MPhil+Statistics+%7C+Freelance+Data+Analyst;Meta-Analysis+(R)+%7C+Panel+Data+(STATA)+%7C+Python+ML;Turning+Complex+Data+into+Validated+Insights" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=faryalrifaz&label=Profile+Views&color=00C2CB&style=for-the-badge" alt="Profile Views" />
-<img src="https://img.shields.io/badge/Location-Pakistan-1E1E2E?style=for-the-badge&color=00C2CB&logo=googlemaps&logoColor=white" alt="Location" />
-<img src="https://img.shields.io/badge/Status-Open+to+Opportunities-1E1E2E?style=for-the-badge&color=00C2CB&logo=briefcase&logoColor=white" alt="Status" />
+<!-- LINE 1: VIEWS (CENTERED, TEAL + GOLD) -->
+<img src="https://komarev.com/ghpvc/?username=Faryalrifaz&label=VIEWS&color=F2CA0F&style=flat-square" alt="Profile Views" />
+
+<br/>
+
+<!-- LINE 2: OPEN FOR FREELANCE & COLLABS (DEEP TEAL) -->
+<img src="https://img.shields.io/badge/Open_for_Freelance_%26_Collabs-076885?style=flat-square" alt="Open for Freelance & Collabs" />
 
 <br/><br/>
 
-<a href="https://github.com/Faryalrifaz"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00C2CB" /></a>
-<a href="https://www.linkedin.com/in/faryal-rifaz"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=00C2CB" /></a>
-<a href="mailto:faryalrifaz@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=00C2CB" /></a>
-<a href="https://twitter.com/FaryalRifaz"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=00C2CB" /></a>
+<!-- LINE 3: SOCIAL ACTION BAR -->
+<a href="https://www.linkedin.com/in/faryal-rifaz"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/Faryalrifaz"><img src="https://img.shields.io/badge/GitHub-076885?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:faryalrifaz@gmail.com"><img src="https://img.shields.io/badge/Email_Me-F2CA0F?style=for-the-badge&logo=gmail&logoColor=076885" alt="Gmail" /></a>
+<a href="https://twitter.com/FaryalRifaz"><img src="https://img.shields.io/badge/X_/_Twitter-076885?style=for-the-badge&logo=twitter&logoColor=F2CA0F" alt="Twitter" /></a>
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<br/>
 
-## About Me
+<!-- ANIMATED TEAL -> GOLD DIVIDER -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:044C62,50:D9A700,100:044C62&height=3" width="100%"/>
 
-<table align="center" width="100%">
+## 👋 About Me
+
+<div align="center">
+
+I am an **MPhil Statistician & Data Scientist** helping researchers, Ph.D. scholars, and organizations transform messy datasets into **validated, publication-ready, and decision-ready insights**.
+
+<br/>
+
+> *"Question the data before trusting it, verify statistical assumptions before modeling, and present results in clear, actionable language."*
+
+<br/>
+
+<img src="https://img.shields.io/badge/🎓_MPhil_in_Statistics-076885?style=for-the-badge" />
+<img src="https://img.shields.io/badge/📑_Research_%26_Meta--Analysis-F2CA0F?style=for-the-badge&labelColor=F2CA0F&color=F2CA0F" />
+<img src="https://img.shields.io/badge/📊_Econometrics_%26_ML_Modeling-076885?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Publication--Ready_Outputs-076885?style=flat-square&labelColor=F2CA0F" />
+<img src="https://img.shields.io/badge/Rigorous_Assumption_Checks-076885?style=flat-square&labelColor=076885" />
+<img src="https://img.shields.io/badge/Clean_%26_Reproducible_Code-076885?style=flat-square&labelColor=F2CA0F" />
+<img src="https://img.shields.io/badge/Clear_Result_Interpretation-076885?style=flat-square&labelColor=076885" />
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:D9A700,50:044C62,100:D9A700&height=3" width="100%"/>
+
+## 💼 Services I Offer
+
+<table width="100%">
   <tr>
-    <td width="58%" valign="top">
-      <h4>Domain Expertise</h4>
-      <p>I'm a Data Scientist focused on building the full lifecycle of a machine learning solution — from raw, messy data to a validated model that supports a real decision. My work sits at the intersection of statistics, engineering, and communication: the model is only as useful as the story it tells.</p>
-      <p>I approach problems the way a researcher does — question the data before trusting it, test assumptions before modeling them, and validate results before presenting them.</p>
-      <p><b>Core Strengths</b><br/>
-      Supervised & Unsupervised Learning &nbsp;·&nbsp; Time-Series Forecasting &nbsp;·&nbsp; Feature Engineering &nbsp;·&nbsp; Model Optimization & Validation &nbsp;·&nbsp; Statistical Inference &nbsp;·&nbsp; Data Visualization & Storytelling</p>
+    <td width="33.3%" align="center" valign="top">
+      <h4>📑 Meta-Analysis &amp; Systematic Reviews</h4>
+      <img src="https://img.shields.io/badge/R_·_metafor-076885?style=flat-square" />
+      <p align="left">
+        • Data extraction & quality appraisal<br/>
+        • Forest & funnel plots<br/>
+        • Heterogeneity, subgroup & sensitivity analysis
+      </p>
     </td>
-    <td width="42%" valign="top">
-      <table width="100%">
-        <tr><td><b>Role</b></td><td>Data Science &amp; Machine Learning</td></tr>
-        <tr><td><b>Primary Stack</b></td><td>Python, R, SQL, Power BI</td></tr>
-        <tr><td><b>Focus Areas</b></td><td>Predictive Modeling, Applied AI</td></tr>
-        <tr><td><b>Currently</b></td><td>Open to ML/DS roles &amp; collaborations</td></tr>
-        <tr><td><b>Location</b></td><td>Pakistan</td></tr>
-        <tr><td><b>Contact</b></td><td>faryalrifaz@gmail.com</td></tr>
-      </table>
+    <td width="33.3%" align="center" valign="top">
+      <h4>📈 Panel Data &amp; Econometrics</h4>
+      <img src="https://img.shields.io/badge/STATA_·_R-F2CA0F?style=flat-square" />
+      <p align="left">
+        • OLS, Fixed/Random Effects & Hausman<br/>
+        • Panel diagnostics & robust errors<br/>
+        • Mediation & moderation analysis
+      </p>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <h4>📊 Survey &amp; Thesis Analysis</h4>
+      <img src="https://img.shields.io/badge/SPSS_·_Excel-076885?style=flat-square" />
+      <p align="left">
+        • Descriptive & inferential hypothesis tests<br/>
+        • Reliability, correlation & regression<br/>
+        • Publication-ready tables & write-up
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <h4>🤖 Machine Learning &amp; Forecasting</h4>
+      <img src="https://img.shields.io/badge/Python_·_Deep_Learning-F2CA0F?style=flat-square" />
+      <p align="left">
+        • Predictive modeling & evaluation<br/>
+        • Time-series forecasting (LSTM/GRU)<br/>
+        • Feature engineering & model tuning
+      </p>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <h4>🧹 Data Cleaning &amp; Thematic Coding</h4>
+      <img src="https://img.shields.io/badge/Excel_·_Python_·_R-076885?style=flat-square" />
+      <p align="left">
+        • Missing values, outliers & structuring<br/>
+        • Exploratory Data Analysis (EDA)<br/>
+        • Structured Excel thematic matrices
+      </p>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <h4>📉 Dashboards &amp; Workflow Automation</h4>
+      <img src="https://img.shields.io/badge/Power_BI_·_Excel-F2CA0F?style=flat-square" />
+      <p align="left">
+        • Interactive KPI & executive dashboards<br/>
+        • Automated reporting & data forms<br/>
+        • Clear visual storytelling for teams
+      </p>
     </td>
   </tr>
 </table>
 
-<div align="center">
-<img src="https://img.shields.io/badge/Problem_Framing-1E1E2E?style=flat-square&color=0D1117&labelColor=00C2CB" height="26"/>
-<img src="https://img.shields.io/badge/Statistical_Rigor-1E1E2E?style=flat-square&color=0D1117&labelColor=00C2CB" height="26"/>
-<img src="https://img.shields.io/badge/Model_Validation-1E1E2E?style=flat-square&color=0D1117&labelColor=00C2CB" height="26"/>
-<img src="https://img.shields.io/badge/Clear_Communication-1E1E2E?style=flat-square&color=0D1117&labelColor=00C2CB" height="26"/>
-</div>
+<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:044C62,50:D9A700,100:044C62&height=3" width="100%"/>
 
-## Featured Projects
+## 🚀 Featured Case Studies
 
-<table align="center" width="100%">
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>Heart Disease Exploratory Analysis</h4>
-      <p>A clinical dataset investigation combining exploratory data analysis with statistical hypothesis testing to identify the strongest predictors of cardiovascular risk. The project moves beyond correlation to test significance, translating raw clinical metrics into an interpretable risk profile.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Focus-Clinical_EDA-00C2CB?style=flat-square" />
-        <img src="https://img.shields.io/badge/Stack-Python_·_Scikit--learn-1E1E2E?style=flat-square&logo=scikitlearn&logoColor=white" />
-      </p>
+      <h4>❤️ Heart Disease Risk Analysis</h4>
+      <img src="https://img.shields.io/badge/Clinical_EDA-F2CA0F?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python_·_Scikit--learn-076885?style=flat-square" />
+      <p>Combined EDA with statistical hypothesis testing to identify top predictors of cardiovascular risk.</p>
       <ul>
-        <li>Identified Oldpeak and chest pain type as the most significant predictive features</li>
-        <li>Applied statistical hypothesis testing to validate risk factors before modeling</li>
-        <li>Built a risk-mapping framework grounded in clinical interpretability, not just accuracy</li>
+        <li>Isolated <i>Oldpeak</i> & chest pain type as key risk drivers</li>
+        <li>Validated significance prior to predictive modeling</li>
       </ul>
-      <p align="right"><a href="https://github.com/Faryalrifaz"><b>View Repository →</b></a></p>
+      <p align="right"><a href="https://github.com/Faryalrifaz"><b>Explore Repo →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h4>House Price Prediction Model</h4>
-      <p>An end-to-end regression pipeline for real estate valuation, built to handle the messiness of real-world housing data — skewed distributions, multicollinearity, and high-cardinality categorical features.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Focus-Regression_Pipeline-00C2CB?style=flat-square" />
-        <img src="https://img.shields.io/badge/Stack-Python_·_Ridge_Regression-1E1E2E?style=flat-square&logo=python&logoColor=white" />
-      </p>
+      <h4>🏠 House Price Prediction Pipeline</h4>
+      <img src="https://img.shields.io/badge/Regression-076885?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python_·_Ridge-F2CA0F?style=flat-square" />
+      <p>End-to-end regularized regression pipeline built to handle real-world skew and multicollinearity.</p>
       <ul>
-        <li>Engineered and scaled features to correct skew and reduce multicollinearity</li>
-        <li>Tuned a regularized Ridge regression model to balance bias and variance</li>
-        <li>Benchmarked performance against baseline models to quantify real improvement</li>
+        <li>Engineered & scaled skewed real-estate features</li>
+        <li>Tuned Ridge regression vs. baseline models</li>
       </ul>
-      <p align="right"><a href="https://github.com/Faryalrifaz"><b>View Repository →</b></a></p>
+      <p align="right"><a href="https://github.com/Faryalrifaz"><b>Explore Repo →</b></a></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>Venezuela Macroeconomic & Resource Dependency Analysis (1960–2023)</h4>
-      <p>A 63-year longitudinal study of Venezuela's economy, examining how GDP performance, inflation, and structural growth have moved in tandem with oil price cycles. The analysis traces how dependency on a single commodity shaped decades of macroeconomic volatility.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Focus-Time_Series_&_Macroeconomics-00C2CB?style=flat-square" />
-        <img src="https://img.shields.io/badge/Stack-R_·_Econometrics_·_ggplot2-1E1E2E?style=flat-square&logo=r&logoColor=white" />
-      </p>
+      <h4>🌎 Venezuela Macroeconomic &amp; Resource Dependency (1960–2023)</h4>
+      <img src="https://img.shields.io/badge/Time_Series_&_Econometrics-F2CA0F?style=flat-square" />
+      <img src="https://img.shields.io/badge/R_·_ggplot2-076885?style=flat-square" />
+      <p>A 63-year longitudinal study tracking how GDP, inflation, and structural economic growth moved with global oil price cycles.</p>
       <ul>
-        <li>Conducted decade-over-decade trend correlation and outlier detection across six decades of data</li>
-        <li>Mapped structural economic shifts against global commodity price cycles</li>
-        <li>Visualized long-run macroeconomic patterns to surface periods of acute resource dependency</li>
+        <li>Mapped decade-over-decade trends, volatility, and outliers across six decades of macro data</li>
+        <li>Quantified how single-commodity dependency shaped long-run economic shifts</li>
       </ul>
-      <p align="right"><a href="https://github.com/Faryalrifaz"><b>View Repository →</b></a></p>
+      <p align="right"><a href="https://github.com/Faryalrifaz"><b>Explore Repo →</b></a></p>
     </td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:D9A700,50:044C62,100:D9A700&height=3" width="100%"/>
 
 ## 🛠️ Technical Stack
 
-<div align="center">
+<table width="100%">
+  <tr>
+    <td width="28%"><b>💻 Core Languages &amp; DB</b></td>
+    <td width="72%">
+      <img src="https://img.shields.io/badge/Python-076885?style=for-the-badge&logo=python&logoColor=F2CA0F"/>
+      <img src="https://img.shields.io/badge/R-076885?style=for-the-badge&logo=r&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MySQL-076885?style=for-the-badge&logo=mysql&logoColor=F2CA0F"/>
+      <img src="https://img.shields.io/badge/Git_&_GitHub-076885?style=for-the-badge&logo=github&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>📊 Statistical &amp; Econometrics</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/STATA-F2CA0F?style=for-the-badge&logo=stata&logoColor=076885"/>
+      <img src="https://img.shields.io/badge/SPSS-052F5F?style=for-the-badge&logo=ibm&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Power_BI-F2CA0F?style=for-the-badge&logo=powerbi&logoColor=076885"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🤖 ML &amp; Data Science</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 
-<p><b>Languages & Core Tools</b></p>
-<img src="https://skillicons.dev/icons?i=python,r,git,github,vscode,powerbi&theme=dark" alt="Tools" />
+<br/>
 
-<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:044C62,50:D9A700,100:044C62&height=3" width="100%"/>
 
-<p><b>Machine Learning & Data Science Frameworks</b></p>
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="Frameworks" />
+## 💼 Experience
 
-<br/><br/>
-
-<p><b>Extra Toolbelt</b></p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-## Experience
-
-<table align="center" width="100%">
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>Machine Learning Intern</h4>
+      <h4>Machine Learning Intern · 2025</h4>
       <p><a href="https://github.com/Faryalrifaz/DataZenix_internship2025"><b>Data Zenix Solutions</b></a></p>
-      <p>Worked across the earlier stages of the ML pipeline, focused on getting raw data into a state where modeling decisions could actually be trusted.</p>
       <ul>
-        <li>Cleaned and preprocessed real-world datasets, handling missing values, outliers, and inconsistent schemas</li>
-        <li>Built and evaluated statistical models, validating assumptions before deployment-level testing</li>
-        <li>Documented workflows to support reproducibility across the team</li>
+        <li>Cleaned & preprocessed real-world datasets (missing values & outliers)</li>
+        <li>Built & evaluated statistical models with validated assumptions</li>
+        <li>Documented reproducible analysis workflows</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>AI &amp; ML Intern</h4>
+      <h4>AI &amp; ML Intern · 2025</h4>
       <p><a href="https://github.com/Faryalrifaz/MurickTechnologies-_internship2025"><b>Murick Technologies</b></a></p>
-      <p>Applied machine learning techniques to practical use cases, with an emphasis on building pipelines that could run reliably beyond a single notebook.</p>
       <ul>
-        <li>Developed and tested applied ML models for real-world problem statements</li>
-        <li>Built repeatable data and model pipelines to reduce manual intervention</li>
-        <li>Automated recurring analysis tasks to improve turnaround time</li>
+        <li>Developed & tested applied ML models for practical use cases</li>
+        <li>Built repeatable pipelines beyond single notebooks</li>
+        <li>Automated recurring analysis tasks for faster turnaround</li>
       </ul>
     </td>
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<br/>
 
-## 📊 GitHub Metrics
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:D9A700,50:044C62,100:D9A700&height=3" width="100%"/>
+
+## 📊 GitHub Analytics
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img width="98%" src="https://github-readme-stats.vercel.app/api?username=Faryalrifaz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=073647&title_color=F2CA0F&icon_color=F2CA0F&text_color=FFFFFF" alt="GitHub Stats" />
+    </td>
+    <td width="50%" align="center">
+      <img width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faryalrifaz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=073647&title_color=F2CA0F&text_color=FFFFFF" alt="Top Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="60%" src="https://github-readme-streak-stats.herokuapp.com?user=Faryalrifaz&theme=tokyonight&hide_border=true&background=073647&ring=F2CA0F&fire=F2CA0F&currStreakLabel=F2CA0F&sideLabels=FFFFFF&dates=F2CA0F" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Faryalrifaz&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=00C2CB&icon_color=00C2CB" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faryalrifaz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=0D1117&title_color=00C2CB" alt="Top Languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Faryalrifaz&theme=tokyonight&hide_border=true&background=0D1117&ring=00C2CB&fire=00C2CB&currStreakLabel=00C2CB" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Faryalrifaz&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00C2CB&line=00C2CB&point=ffffff" alt="Activity Graph" width="95%"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Faryalrifaz&theme=tokyo-night&hide_border=true&bg_color=073647&color=F2CA0F&line=F2CA0F&point=FFFFFF&area=true" alt="Activity Graph" width="98%"/>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<br/>
+
+<!-- ANIMATED CONTRIBUTION SNAKE (Uncomment after adding the GitHub Action file below) -->
+<!--
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Faryalrifaz/Faryalrifaz/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="98%" />
+</div>
+<br/>
+-->
 
 <div align="center">
 
-### 💬 Let's Connect & Collaborate
+<!-- SLEEK ANIMATED QUOTE TYPING -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=16&duration=3500&pause=1200&color=076885&center=true&vCenter=true&width=650&lines=%22Data+is+the+new+oil%2C+but+statistical+insight+is+the+refinery.%22+%E2%9A%A1;Let's+build+something+impactful+together!" alt="Quote Animation" />
+</a>
 
-<img src="https://img.shields.io/badge/Open%20to-Collaborations-00C2CB?style=for-the-badge&logo=handshake&logoColor=white"/>
-<img src="https://img.shields.io/badge/Open%20to-Freelance-00C2CB?style=for-the-badge&logo=upwork&logoColor=white"/>
+<br/>
 
-<br/><br/>
+### 🤝 Let's Collaborate
 
-<i>"Data is the new oil, but insight is the refinery."</i> ⚡
+Need statistical synthesis for a research paper, panel data modeling, or an end-to-end analytics pipeline?  
+**Send a message on LinkedIn or email with your dataset & goal for a quick scope review.**
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2CB,50:2C5364,100:0F2027&height=120&section=footer" width="100%"/>
+<!-- SHIMMERING WAVING FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9A700,100:044C62&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
