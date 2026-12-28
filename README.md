@@ -8,12 +8,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2600&pause=900&color=076885&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Faryal+Rifaz+%F0%9F%91%8B;MPhil+Statistics+%7C+Freelance+Data+Analyst;Meta-Analysis+(R)+%7C+Panel+Data+(STATA)+%7C+Python+ML;Turning+Complex+Data+into+Validated+Insights" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
 <!-- CUSTOM ANIMATED DATA ANALYST GIF (PURE WHITE BG) -->
 <img src="https://raw.githubusercontent.com/faryalrifaz3374/faryalrifaz3374/main/data_analyst.gif" width="240" alt="Data Analyst Animation" />
 
-<br/><br/>
+<br/>
 
 <!-- LINE 1: VIEWS (CENTERED, TEAL + GOLD) -->
 <img src="https://komarev.com/ghpvc/?username=faryalrifaz3374&label=VIEWS&color=F2CA0F&style=flat-square" alt="Profile Views" />
